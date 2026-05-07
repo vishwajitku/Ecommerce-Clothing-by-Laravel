@@ -1,0 +1,22 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class BlogPost extends Model
+{
+    protected $guarded = [];
+
+    public function blog(){
+        return $this->belongsTo(BlogCategory::class , 'blog_category_id' , 'id');
+    }
+
+    public function comments(){
+        return $this->hasMany(Comment::class , 'blog_id' , 'id');
+    }
+
+    public function user(){
+        return $this->belongsTo(User::class , 'user_id' , 'id');
+    }
+}

@@ -1,0 +1,881 @@
+html {
+    scroll-behavior: smooth;
+}
+
+.vishwa_remove_d {
+    display: none !important;
+}
+
+.vishwa_mode_img_fix {
+    width: 30%;
+}
+
+.dropdown-item.notify-item:hover {
+    background-color: #e9ecef; /* light gray */
+}
+
+.cursor-pointer {
+    cursor: pointer;
+}
+
+.product-media {
+    position: relative;
+}
+
+.wishlist-remove {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    width: 32px;
+    height: 32px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(0, 0, 0, 0.2);
+    color: #fff;
+
+    font-size: 20px;
+    line-height: 28px;
+
+    cursor: pointer;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wishlist-remove:hover {
+    transition: 0.3s;
+    background: #ef4444; /* red */
+}
+
+.product-card {
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+.product-card.removing {
+    opacity: 0;
+    transform: translateY(-20px); /* slide up while fading */
+}
+
+.product_model_view_p {
+    display: flex;
+}
+
+.attributes_vishwa label {
+    margin: 0;
+}
+
+.cart-discount {
+    min-width: 380px;
+}
+.coupon-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    border: 1px dashed #4caf50;
+    background: #f1fff5;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.coupon-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.coupon-label {
+    font-size: 13px;
+    color: #2e7d32;
+    font-weight: 500;
+}
+
+.coupon-code {
+    background: #4caf50;
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.remove-coupon-btn {
+    border: none;
+    background: transparent;
+    color: #c62828;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.remove-coupon-btn:hover {
+    color: #b71c1c;
+    text-decoration: underline;
+}
+
+.noti-icon-badge-vishwa {
+    width: 20px;
+    height: 20px;
+    padding: 0 !important; /* 🔥 THIS is critical */
+    border-radius: 50% !important;
+    font-size: 11px;
+    line-height: 20px; /* center vertically */
+    display: inline-flex; /* center horizontally */
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.new-dot-red {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background-color: #dc143c;
+    border-radius: 50%;
+    margin-left: 6px;
+}
+
+.unread-dot {
+    width: 10px;
+    height: 10px;
+    background: red;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.user-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    transition: background 0.2s;
+    position: relative;
+}
+
+.user-item:hover {
+    background: #f3f4f6; /* light gray */
+}
+
+.user-item img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/* Name & last message */
+.user-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.user-info .name {
+    font-weight: 600;
+    color: #111827;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.user-info .last-message {
+    font-size: 0.85rem;
+    color: #6b7280;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Unread badge */
+.unread-badge {
+    background-color: #ef4444; /* red */
+    color: #fff;
+    font-size: 11px;
+    font-weight: bold;
+    width: 18px; /* fixed width */
+    height: 18px; /* fixed height */
+    border-radius: 50%; /* perfect circle */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.list-group-item {
+    cursor: pointer;
+}
+
+/* <---------------------------------seacrch------------------------------ */
+.six-cols {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.six-cols .item {
+    flex: 0 0 calc((100% - 80px) / 6);
+}
+/* <----------details page------------------------------------------ */
+
+.product-attribute {
+    margin-bottom: 5px;
+}
+
+.attr-title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-transform: capitalize;
+}
+
+.attr-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.attr-option {
+    position: relative;
+    cursor: pointer;
+}
+
+.attr-radio {
+    display: none;
+}
+
+.attr-label {
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 42px;
+    height: 36px;
+    padding: 0 14px;
+    border: 1px solid #ddd;
+    border-radius: 1px;
+    background: #fff;
+    font-size: 14px;
+    font-weight: 400;
+    transition: all 0.25s ease;
+}
+
+.attr-option:hover .attr-label {
+    border-color: #ef837b;
+}
+
+.attr-radio:checked + .attr-label {
+    background: #ef837b;
+    color: #fff;
+    border-color: #ef837b;
+}
+
+.px-6 {
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+
+.px-7 {
+    padding-left: 5rem;
+    padding-right: 5rem;
+}
+
+/* <--------------------------------review--------------------------------------- */
+
+.review-form {
+    width: 100%;
+    background: #fff;
+    padding: 25px;
+    border-radius: 0px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.review-form .form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 400;
+    color: #111827;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+.stars {
+    display: flex;
+    flex-direction: row-reverse; /* important so ~ works left-to-right */
+    justify-content: left;
+    gap: 5px;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.stars label span {
+    cursor: pointer;
+    font-size: 28px;
+}
+
+/* Hover effect */
+.stars label:hover,
+.stars label:hover ~ label {
+    color: #f39c12;
+}
+
+/* Keep stars filled when selected */
+.stars input:checked ~ span,
+.stars input:checked ~ label span {
+    color: #f39c12;
+}
+
+#review,
+.form-select {
+    background-color: #f1f3f5d3; /* darker than default */
+    border-color: #ced4da;
+    color: #212529;
+}
+
+/* <------------------------------------- flter  ----------------------- */
+.price-filter {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    width: 100%;
+}
+
+.price-filter h4 {
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.price-inputs {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.price-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 6px 10px;
+    width: 100%;
+}
+
+.price-box span {
+    font-size: 14px;
+    color: #666;
+    margin-right: 6px;
+}
+
+.price-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 14px;
+}
+
+.dash {
+    color: #aaa;
+}
+
+.price-btn {
+    margin-top: 12px;
+    width: 100%;
+    background: #111;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* <---loader-- for filer */
+#product-loader {
+    min-height: 60px;
+}
+
+/* <----------------------------order delats user---------------------------  */
+.vishwa_tab_user_details td {
+    padding: 0px;
+}
+.vishwa_tab_user_details th {
+    padding-left: 5px;
+    padding-right: 5px;
+}
+
+/* <-------------------------- user profile setting--------------------------  */
+.custom-file-upload {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 18px;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.custom-file-upload:hover {
+    opacity: 0.9;
+    transform: translateY(-1px);
+}
+
+.file-name {
+    display: block;
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* <----------------------------------- search  layout----------------------------------------------  */
+* {
+    box-sizing: border-box;
+}
+
+.openBtn {
+    background: black;
+    border: none;
+    padding: 10px 15px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.openBtn:hover {
+    background: #bbb;
+}
+
+.overlay {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    z-index: 20;
+    top: 0px;
+    left: 0;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+        opacity 0.5s ease,
+        visibility 0.5s ease;
+}
+
+.overlay.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.overlay-content {
+    position: relative;
+    width: 100%;
+    text-align: center;
+    margin: auto;
+    transform: translateY(-30px);
+    opacity: 0;
+    transition:
+        transform 0.6s ease,
+        opacity 0.6s ease;
+}
+
+.over-over-above form {
+    width: 85%;
+    margin: auto;
+}
+
+.over-over-above {
+    background: #ddd;
+}
+
+.overlay.show .overlay-content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.overlay .closebtn {
+    font-size: 60px;
+    background: #ddd;
+    cursor: pointer;
+    color: goldenrod;
+    transition: 0.3s;
+}
+
+.overlay .closebtn:hover {
+    color: #ccc;
+}
+
+.overlay input[type="text"] {
+    padding: 15px;
+    font-size: 29px;
+    color: goldenrod;
+    font-weight: 100;
+    border: none;
+    width: 100%;
+    background: #ddd;
+}
+
+.overlay input:focus,
+select:focus {
+    outline: none;
+}
+
+.overlay-content form {
+    display: flex;
+}
+.overlay button {
+    background: #ddd;
+    font-size: 35px;
+    color: goldenrod;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.overlay button:hover {
+    background: #bbb;
+}
+.over-over-see {
+    background: #ffffffdb;
+}
+
+#inner-div {
+    width: 85%;
+    margin: auto;
+    height: 100vh;
+    overflow-y: auto; /* allow scrolling */
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none; /* IE 10+ */
+}
+
+/* optional: nicer scrollbar */
+#inner-div::-webkit-scrollbar {
+    width: 6px;
+}
+
+/* < ----------------------wishlist-----------------------------------  */
+.wishlist-vishwa {
+    color: #c66;
+}
+.wishlist-vishwa:hover {
+    color: palevioletred;
+}
+/* <-----------------------------------model product----------------------------------------  */
+.vishwa-model {
+    min-height: 300px;
+}
+
+.product-details-action .btn-cart:hover,
+.product-details-action .btn-cart:focus {
+    border-color: #c66;
+    background-color: #c66;
+    color: white;
+    text-transform: uppercase;
+    box-shadow: none;
+    font-size: 1.4rem;
+}
+
+.product-details-action .btn-cart {
+    text-transform: uppercase;
+    box-shadow: none;
+    font-size: 1.4rem;
+}
+
+.attributes_vishwa .attr-label {
+    height: 30px;
+}
+
+/* <---------------------------------------chart - icon-----------------------------------------   */
+.chat-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background: #0d6efd;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.chat-float:hover {
+    background: #0b5ed7;
+    transform: scale(1.1);
+}
+
+/* <------chat- */
+
+/* body {
+    background: #eef1f6;
+} */
+
+.chat-app {
+    display: flex;
+    height: 90vh;
+    max-width: 1200px;
+    width: 900px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 3px;
+    overflow: hidden;
+    box-shadow: 0px 15px 40px rgba(0, 0, 0, 0.23);
+}
+
+/* ================= Sidebar ================= */
+
+.chat-sidebar {
+    width: 300px;
+    background: #f8f9fc;
+    border-right: 1px solid #e6e6e6;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-header {
+    padding: 20px;
+    border-bottom: 1px solid #e6e6e6;
+    font-weight: 600;
+}
+
+.chat-user {
+    display: flex;
+    gap: 12px;
+    padding: 15px 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.chat-user:hover {
+    background: #e9ecef;
+}
+
+.chat-user.active {
+    background: #dbe4ff;
+}
+
+.avatar {
+    width: 45px;
+    height: 45px;
+    background: #4e73df;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.user-info small {
+    display: block;
+    color: #888;
+    font-size: 12px;
+}
+
+/* ================= Main Chat ================= */
+
+.chat-main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.chat-main-header {
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    border-bottom: 1px solid #e6e6e6;
+}
+
+.status {
+    font-size: 12px;
+    color: #28a745;
+}
+
+/* Body */
+.chat-body {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+    background: #f4f6fb;
+}
+
+/* Messages */
+.message {
+    max-width: 60%;
+    padding: 12px 18px;
+    border-radius: 18px;
+    margin-bottom: 15px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.message.sent {
+    background: #4e73df;
+    color: #fff;
+    margin-left: auto;
+    border-bottom-right-radius: 5px;
+}
+
+.message.received {
+    background: #e9ecef;
+    color: #333;
+    border-bottom-left-radius: 5px;
+}
+
+/* Footer */
+.chat-footer {
+    height: 15%;
+    display: flex;
+    padding: 15px;
+    border-top: 1px solid #e6e6e6;
+    background: #fff;
+}
+
+.chat-footer textarea {
+    flex: 1;
+    border: none;
+    resize: none;
+    padding: 12px;
+    border-radius: 25px;
+    background: #f1f3f7;
+    outline: none;
+}
+
+.chat-footer button {
+    background: #4e73df;
+    border: none;
+    color: #fff;
+    width: 50px;
+    height: 50px;
+    margin-left: 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.chat-footer button:hover {
+    background: #2e59d9;
+}
+
+/* <---------------------- */
+.product-media {
+    position: relative;
+    aspect-ratio: 3 / 4; /* vertical rectangle */
+    overflow: hidden;
+}
+
+.product-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* keeps image nicely cropped */
+}
+
+/* /----------------------------------------------------- responsove for mobile----------------------------  */
+@media (max-width: 480px) {
+    /* <--------------------------------------search ------------------------  */
+    .overlay input[type="text"] {
+        padding: 15px;
+        font-size: 17px;
+        color: goldenrod;
+        font-weight: 100;
+        border: none;
+        width: 100%;
+        background: #ddd;
+    }
+
+    .overlay button {
+        background: #ddd;
+        font-size: 25px;
+    }
+
+    .overlay .closebtn {
+        font-size: 50px;
+    }
+
+    .over-over-above form {
+        width: 95%;
+        margin: auto;
+    }
+
+    /* <--------------------------------------review-----------------------------  */
+    .review-form {
+        width: 100%;
+        background: #fff;
+        padding: 15px;
+    }
+
+    /* <---------------------------------------chat-------------------------------------  */
+    .chat-app {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        max-width: 1200px;
+        width: 95%;
+        margin: 40px auto;
+    }
+
+    .chat-sidebar {
+        display: none;
+    }
+
+    /* <----------------------------------- shopping cart-----------------------------------   */
+
+    .product-col .product-media {
+        max-width: 40%;
+    }
+
+    /* <-----------------------model - card---------------------  */
+    .product_model_view_p {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .vishwa_mode_img_fix {
+        width: 100%;
+        height: 90%;
+    }
+
+    .modal-content {
+        width: 90%;
+        margin: auto;
+    }
+
+    .modal-body .close {
+        background: #343434;
+        padding: 0.5rem 1rem;
+        color: white;
+    }
+
+    .product-details-action {
+        margin-bottom: 2 rem;
+    }
+    .right-sde {
+        margin-top: 2rem;
+    }
+}
